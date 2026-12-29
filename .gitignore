@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ACT experiment data — do not publish
+data/
+
+# Generated analysis summaries
+analysis/*.csv
+
+# Audio stimuli are intentionally kept public
